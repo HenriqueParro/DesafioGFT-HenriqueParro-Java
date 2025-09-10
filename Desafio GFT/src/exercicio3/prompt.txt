@@ -14,10 +14,12 @@ Preciso de boas práticas para implementar essa conexão de forma segura e escal
 
 Especifique:
 
-Como estruturar corretamente a chamada HTTP em Java.
+Quero que você implemente o método conectar() em Java, seguindo boas práticas, incluindo:
 
-Como lidar com o token de autenticação de forma segura (sem expor direto no código).
+Uso de uma biblioteca moderna para chamadas HTTP (ex.: HttpClient ou OkHttp).
 
-Sugestões de bibliotecas Java modernas (ex.: HttpClient, OkHttp, etc.) para fazer a requisição.
+Autenticação via token no cabeçalho da requisição.
 
-Um exemplo de código que mostre como implementar o método conectar(), incluindo o envio do cabeçalho com o token.
+Tratamento adequado de erros e respostas da API.
+
+Sugestão de como armazenar o token de forma segura, sem deixá-lo hardcoded no código.
